@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+  <meta charset="utf-8">
+  <title>{{ title or "IdliStack" }}</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="/assets/idlistack_website/css/idlistack_theme.css">
+</head>
+
+  <body>
+    {% include "idlistack_website/templates/includes/navbar.html" %}
+
+    <main id="main-content">
+      {% block page_content %}
+      <!-- page content will go here -->
+      {% endblock %}
+    </main>
+
+    <footer>
+      <p>© {{ frappe.utils.now_datetime().year }} IdliStack</p>
+    </footer>
+  </body>
+</html>

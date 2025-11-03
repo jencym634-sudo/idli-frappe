@@ -1,0 +1,72 @@
+{% extends "templates/web.html" %}
+{% block style %}
+<link rel="stylesheet" href="{{ '/assets/idlistack_website/css/idlistack.css' }}">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+{% endblock %}
+{% block page_content %}
+
+<!-- Hero Section -->
+<section class="hero animate">
+  <div class="hero-content">
+    <h1>Welcome to IDLISTACK </h1>
+    <p>Secure, responsible cloud infrastructure for social impact.</p>
+    <div class="hero-buttons">
+      <a href="/join" class="btn primary">Join Us</a>
+      <a href="/about" class="btn secondary">Learn More</a>
+    </div>
+  </div>
+</section>
+
+<!-- Features Section -->
+<section class="features animate">
+  <div class="feature animate">
+    <h3>Collaboration</h3>
+    <p>Connect with like-minded individuals and organizations to create lasting social impact.</p>
+  </div>
+  <div class="feature">
+    <h3>Innovation</h3>
+    <p>Use cutting-edge tools and knowledge to drive transformation in communities.</p>
+  </div>
+  <div class="feature">
+    <h3>Growth</h3>
+    <p>Develop your digital and leadership skills to create change where it matters most.</p>
+  </div>
+</section>
+
+<!-- Call to Action Section -->
+<section class="cta animate">
+  <h2>Be Part of the Movement</h2>
+  <p>Together we can build a better digital tomorrow.</p>
+  <a href="/get-involved" class="btn primary">Get Involved</a>
+</section>
+<script src="/assets/idlistack_website/js/animation.js"></script>
+<!-- Footer -->
+<footer class="site-footer animate">
+  <div class="footer-content">
+    <div class="footer-left">
+      <h3>IdliStack</h3>
+      <p>Empowering changemakers through reliable cloud hosting.</p>
+    </div>
+    <div class="footer-links">
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
+      <a href="/privacy">Privacy Policy</a>
+    </div>
+    <div class="footer-social">
+      <a href="https://www.facebook.com/Tech4Goodx" aria-label="facebook"><i class="fa-brands fa-facebook"></i></a>
+      <a href="https://www.linkedin.com/company/tech4good-community/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="https://github.com/" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    © {{ frappe.utils.now_datetime().year }} IdliStack. All rights reserved.
+  </div>
+</footer>
+
+
+{% endblock %}
+
+
+
+

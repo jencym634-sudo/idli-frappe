@@ -1,0 +1,426 @@
+
+{% extends "/templates/web.html" %}
+{% block title %}IdliStack - Smart Cloud for Nonprofits{% endblock %}
+
+{% block page_content %}
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+/>
+
+
+<!-- Hero Section -->
+<section class="hero">
+  <h1>Powering Nonprofits with Simplicity & Tech</h1>
+  <p>Manage your digital presence, host your platform, and grow your impact — all in one cloud.</p>
+  <img src="/assets/idlistack_website/images/people.jpg" alt="T4GC">
+</section>
+<section class="platforms">
+  <div class="platform-container">
+    <div class="platform-card">
+      <a href="/new1.html">
+        <img src="/assets/idlistack_website/images/f1.png" alt="Mattermost logo" class="platform-logo" />
+      </a>
+      <h3>Mattermost</h3>
+      <p>
+        Mattermost is a secure, open-source, self-hosted collaboration platform designed for technical and enterprise teams.
+      </p>
+    </div>
+    <div class="platform-card">
+      <a href="frappe.html">
+        <img src="/assets/idlistack_website/images/frappe.png" alt="Frappe logo" class="platform-logo" />
+      </a>
+      <h3>Frappe</h3>
+      <p>Frappe Framework is a full-stack web application framework built with Python and JavaScript.</p>
+      <div class="buttons">
+        <button>Migrate</button>
+        <button>New site</button>
+      </div>
+    </div>
+
+    <div class="platform-card">
+      <a href="worpress.html">
+        <img src="/assets/idlistack_website/images/wordpress.png" alt="WordPress logo" class="platform-logo" />
+      </a>
+      <h3>WordPress</h3>
+      <p>WordPress lets you easily create, customize, and manage websites to full-scale platforms.</p>
+      <div class="buttons">
+        <button>Migrate</button>
+        <button>New site</button>
+      </div>
+    </div>
+
+    <div class="platform-card">
+      <a href="ghost.html">
+        <img src="/assets/idlistack_website/images/ghost.png" alt="Ghost logo" class="platform-logo" />
+      </a>
+      <h3>Ghost</h3>
+      <p>Ghost is open-source software that can be installed and maintained on almost any VPS hosting provider.</p>
+      <div class="buttons">
+        <button>Migrate</button>
+        <button>New site</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-column">
+      <img src="/assets/idlistack_website/images/idlistack-logo.png" alt="IdliStack Logo" class="footer-logo">
+      <form class="subscribe-form">
+        <input type="email" placeholder="Your   email address" required>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+
+    <div class="footer-column">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/signup">Sign up</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>Social</h4>
+       <ul class="social-links">
+  <li><a href="https://www.facebook.com/Tech4Goodx" target="_blank"><i class="fa-brands fa-facebook-f"></i> Facebook</a></li>
+  <li><a href="https://github.com/idlistack" target="_blank"><i class="fa-brands fa-github"></i> Github</a></li>
+  <li><a href="https://www.instagram.com/tech4goodcommunity"><i class="fa-brands fa-instagram"></i>Instagram</a></li>
+  <li><a href="https://www.linkedin.com/company/tech4good-community/" target="_blank"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a></li>
+</ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>©2025 . Published by <strong>Tech4Good Community.</strong></p>
+  </div>
+</footer>
+
+{% endblock %}
+
+{% block style %}
+<style>
+  body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background-color: #ffffff;
+    color: #222;
+    scroll-behavior: smooth;
+  }
+
+
+  /* Hero Section */
+  .hero {
+    text-align: center;
+    padding: 180px 8% 120px;
+    background-color: #fff;
+    overflow: hidden;
+  }
+
+  .hero h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: #111;
+    opacity: 0;
+    transform: translateY(40px);
+    animation: fadeUp 1s ease-out forwards;
+  }
+
+  .hero p {
+    margin-top: 15px;
+    color: #555;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    opacity: 0;
+    transform: translateY(40px);
+    animation: fadeUp 1s ease-out 0.2s forwards;
+  }
+
+  .hero img {
+    margin-top: 60px;
+    width: 90%;
+    max-width: 800px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    opacity: 0;
+    transform: translateY(40px);
+    animation: fadeUp 1s ease-out 0.4s forwards;
+  }
+
+
+
+/* --- Footer Styles --- */
+.site-footer {
+  background-color: #fff;
+  padding: 40px 0 20px;
+  color: #333;
+  font-family: "Poppins", sans-serif;
+  border-top: 1px solid #eee;
+}
+
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center; /* this centers all columns vertically */
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+  gap: 60px;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 220px;
+}
+
+.footer-logo {
+  width: 150px;
+  margin-bottom: 15px;
+}
+
+.subscribe-form {
+  display: flex;
+  background: #f5f5f5;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.subscribe-form input {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  background: #fff;
+}
+
+.subscribe-form button {
+  background: #222;
+  color: #fff;
+  border: none;
+  padding: 0 18px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.subscribe-form button:hover {
+  background: #000;
+}
+
+.footer-column h4 {
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+  text-decoration: none;
+  color: #333;
+  transition: 0.3s;
+}
+
+.footer-column ul li a:hover {
+  color: #6c63ff;
+}
+
+.social-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.social-links li {
+  margin-bottom: 10px;
+}
+
+.social-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.3s ease;
+}
+
+.social-links a i {
+  font-size: 16px;
+  color: #080808;
+}
+
+.social-links a:hover {
+  color: #0c0c0c;
+}
+
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #eee;
+  margin-top: 30px;
+  padding-top: 15px;
+  font-size: 14px;
+  color: #777;
+}
+.footer-column:nth-child(2) {
+  margin-left: 60px; /* increase this number for more space */
+}
+  
+  /* Section */
+.platforms {
+  text-align: center;
+  padding: 60px 0;
+  background-color: #fff;
+}
+.footer-column.social {
+  margin-top: 10px; /* increase if you need to lower it more */
+}
+
+/* Banner Image */
+.banner img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  margin: 0 auto 40px;
+  display: block;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+
+/* Cards Container */
+.platform-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  padding-top: 20px;
+}
+
+/* Each Card */
+.platform-card {
+  background: #fff;
+  border: 1px solid #f0f0f0;
+  border-radius: 16px;
+  width: 270px;
+  padding: 35px 25px;
+  text-align: left;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+}
+
+.platform-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+/* Logo */
+.platform-logo {
+  width: 90px;           /* Increased size */
+  height: 90px;          /* Keep it square */
+  object-fit: contain;   /* Keeps proportions clean */
+  margin-bottom: 25px;
+  display: block;
+}
+
+/* Heading */
+.platform-card h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+/* Description */
+.platform-card p {
+  color: #555;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+
+/* Hover Float Effect */
+.platform-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+/* Responsive */
+@media (max-width: 768px) {
+  .platform-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+
+  @keyframes fadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(40px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  /* Apply the same fade-up effect to all main sections */
+section,
+.footer-container,
+.footer-bottom {
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeUp 1s ease-out forwards;
+}
+
+/* Delay animations slightly for nicer sequence */
+section:nth-of-type(1) { animation-delay: 0.2s; }
+section:nth-of-type(2) { animation-delay: 0.4s; }
+section:nth-of-type(3) { animation-delay: 0.6s; }
+.footer-container { animation-delay: 0.8s; }
+.footer-bottom { animation-delay: 1s; }
+/* Hide buttons (like your first screenshot) */ .buttons { display: none; }
+/* Buttons inside card  .buttons { margin-top: 15px; } .buttons button { background: #f3f3f3; border: none; padding: 6px 12px; border-radius: 6px; margin-right: 8px; cursor: pointer; transition: background 0.3s; } .buttons button:hover { background: #ddd; }
+*/
+</style>
+{% endblock %}
+
+{% block script %}
+<script>
+  // Navbar scroll shadow
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 30) navbar.classList.add('scrolled');
+    else navbar.classList.remove('scrolled');
+  });
+
+  // Scroll reveal
+  const revealElements = document.querySelectorAll('.feature-box, .cta');
+  const revealOnScroll = () => {
+    revealElements.forEach(el => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight - 100) {
+        el.classList.add('visible');
+      }
+    });
+  };
+
+  window.addEventListener('scroll', revealOnScroll);
+  window.addEventListener('load', revealOnScroll);
+</script>
+{% endblock %}

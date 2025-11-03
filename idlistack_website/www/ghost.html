@@ -1,0 +1,247 @@
+{% extends "/templates/web.html" %}
+{% block page_content %}
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <section class="mattermost">
+    <div class="content-wrapper">
+      <div class="logo">
+        <img src="assets/idlistack_website/images/ghost.png" alt="Mattermost Logo">
+      </div>
+      <div class="text-content">
+        <h1>Ghost</h1>
+        <p>
+        Ghost is open source software, and can be installed and maintained relatively easily on just about any VPS hosting provider. Additionally, we run an official PaaS for Ghost called Ghost(Pro), where you can have a fully managed instance set up in a couple of clicks. All revenue from Ghost(Pro) goes toward funding the future development of Ghost itself, so by using our official hosting you’ll also be funding developers to continue to improve the core product for you.</p>
+ <div class="buttons"> 
+  <button><a href="https://x.com/home"><i class="fa-brands fa-x-twitter"></i> Share</button></a>
+  <button><a href="https://bsky.app/"><i class="fa-brands fa-mastodon"></i> Share</button></a>
+  <button><a href="https://facebook.com/home"><i class="fa-brands fa-facebook-f"></i> Share</button></a>
+  <button><a href="http://linkedin.com/"><i class="fa-brands fa-linkedin-in"></i> Share</button></a>
+  <button><a href="https://mail.google.com/"><i class="fa-solid fa-envelope"></i> Email</button></a>
+  <button><i class="fa-solid fa-copy"></i> Copy</button> 
+</div>
+    </div>
+  </section>
+  <footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-column">
+      <img src="/assets/idlistack_website/images/idlistack-logo.png" alt="IdliStack Logo" class="footer-logo">
+      <form class="subscribe-form">
+        <input type="email" placeholder="Your email address" required>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+
+    <div class="footer-column">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/signup">Sign up</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>Social</h4>
+       <ul class="social-links">
+  <li><a href="https://www.facebook.com/Tech4Goodx" target="_blank"><i class="fa-brands fa-facebook-f"></i> Facebook</a></li>
+  <li><a href="https://github.com/idlistack" target="_blank"><i class="fa-brands fa-github"></i> Github</a></li>
+  <li><a href="https://www.instagram.com/tech4goodcommunity"><i class="fa-brands fa-instagram"></i>Instagram</a></li>
+  <li><a href="https://www.linkedin.com/company/tech4good-community/" target="_blank"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a></li>
+</ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>©2025 . Published by <strong>Tech4Good Community.</strong></p>
+  </div>
+</footer>
+{% endblock %}
+
+{% block style %}
+<style>
+.site-footer {
+  background-color: #fff;
+  padding: 40px 0 20px;
+  color: #333;
+  font-family: "Poppins", sans-serif;
+  border-top: 1px solid #eee;
+}
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center; /* this centers all columns vertically */
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+  gap: 60px;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 220px;
+}
+
+.footer-logo {
+  width: 150px;
+  margin-bottom: 15px;
+}
+
+.subscribe-form {
+  display: flex;
+  background: #f5f5f5;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.subscribe-form input {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  background: #fff;
+}
+
+.subscribe-form button {
+  background: #222;
+  color: #fff;
+  border: none;
+  padding: 0 18px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.subscribe-form button:hover {
+  background: #000;
+}
+
+.footer-column h4 {
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+  text-decoration: none;
+  color: #333;
+  transition: 0.3s;
+}
+
+.footer-column ul li a:hover {
+  color: #6c63ff;
+}
+.social-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.social-links li {
+  margin-bottom: 10px;
+}
+
+.social-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.3s ease;
+}
+
+.social-links a i {
+  font-size: 16px;
+  color: #070707;
+}
+
+.social-links a:hover {
+  color: #090909;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #eee;
+  margin-top: 30px;
+  padding-top: 15px;
+  font-size: 14px;
+  color: #777;
+}
+.footer-column:nth-child(2) {
+  margin-left: 60px; /* increase this number for more space */
+}
+.mattermost {
+  max-width: 900px;
+  margin-top: 80px;
+  padding: 20px;
+}
+
+.content-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.logo img {
+  width: 180px;
+  height: auto;
+}
+
+.text-content {
+  flex: 1;
+  min-width: 280px;
+}
+
+.text-content h1 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.text-content p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.buttons button {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  transition: all 0.3s ease;
+}
+
+.buttons button:hover {
+  background: #f3f3f3;
+}
+
+.buttons i {
+  font-size: 14px;
+}
+
+</style>
+{% endblock %}
